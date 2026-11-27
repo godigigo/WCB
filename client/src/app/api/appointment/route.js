@@ -12,9 +12,8 @@ const STAFF_BCC_EMAILS = [
   "trilok@godigigo.com",
   "ajothivijayarani@femwell.com",
   "tkoch@femwell.com",
-  "jarreaga@femwell.com",
-  "v-nsanchez@femwell.com",
-  "cgaray@femwell.com",
+  "ncontreras@femwell.com",
+  "sapimentel@femwell.com",
 ];
 
 const FROM_EMAIL =
